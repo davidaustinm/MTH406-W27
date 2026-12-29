@@ -1,0 +1,346 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Introducing vector spaces</title>
+
+  <exercise>
+    <introduction>
+      <p>
+        Suppose that
+        <md>
+          M_1 = \begin{bmatrix}
+            1 \amp 0 \\
+            0 \amp 1
+          \end{bmatrix}
+          ~~~
+          M_2 = \begin{bmatrix}
+            1 \amp 0 \\
+            0 \amp -1
+          \end{bmatrix}
+          ~~~
+          M_3 = \begin{bmatrix}
+            0 \amp 1 \\
+            1 \amp 0
+          \end{bmatrix}
+        </md>
+      </p>
+    </introduction>
+
+    <task workspace="1in">
+      <statement>
+        <p>
+          Find the scalar multiple <m>3M_2</m>.
+        </p>
+      </statement>
+      <solution component="01">
+        <p>
+        </p>
+      </solution>
+    </task>
+
+    <task workspace="1in">
+      <statement>
+        <p>
+          Find the linear combination of <m>M_1</m>, <m>M_2</m>, and
+          <m>M_3</m> with weights <m>c_1=-4</m>, <m>c_2=3</m>, and
+          <m>c_3=2</m>.
+        </p>
+      </statement>
+      <solution component="01">
+        <p>
+        </p>
+      </solution>
+    </task>
+
+    <task workspace="1.75in">
+      <statement>
+        <p>
+          Can the matrix
+          <m>
+            \begin{bmatrix}
+              2 \amp -1 \\
+              -1 \amp 4
+            \end{bmatrix}
+          </m>
+          be written as a linear combination of <m>M_1</m>,
+          <m>M_2</m>, and <m>M_3</m>?
+        </p>
+      </statement>
+      <solution component="01">
+        <p>
+        </p>
+      </solution>
+    </task>
+
+    <task workspace="1in">
+      <statement>
+        <p>
+          Can the matrix
+          <m>
+            \begin{bmatrix}
+              2 \amp -1 \\
+              1 \amp 4
+            \end{bmatrix}
+          </m>
+          be written as a linear combination of <m>M_1</m>,
+          <m>M_2</m>, and <m>M_3</m>?
+        </p>
+      </statement>
+      <solution component="01">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <exercise>
+    <introduction>
+      <p>
+        There are other types of mathematical objects on which we can
+        perform scalar multiplication and addition.  Polynomials are
+        another important example.  Suppose that <m>p(x)=2x^2-4</m>
+        and <m>q(x)=x+7</m>.  Find
+      </p>
+    </introduction>
+
+    <task workspace="0.5in">
+      <statement>
+        <p>
+          <m>3p(x)</m>.
+        </p>
+      </statement>
+      <solution component="01">
+        <p>
+        </p>
+      </solution>
+    </task>
+
+    <task workspace="1in">
+      <statement>
+        <p>
+          <m>p(x)+q(x)</m>.
+        </p>
+      </statement>
+      <solution component="01">
+        <p>
+        </p>
+      </solution>
+    </task>
+
+    <task workspace="1in">
+      <statement>
+        <p>
+          If <m>p(x) = (2+i)x^2 - 3x + i</m>, we say that <m>p</m> is
+          a polynomial with complex coefficients, the set of which we
+          will write as <m>\complex[x]</m>.  Find
+          <md>
+            (1-i)p(x)
+          </md>
+          and verify that it is again a polynomial in
+          <m>\complex[x]</m>.
+        </p>
+      </statement>
+      <solution component="01">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <exercise>
+    <title>Vector spaces</title>
+    <introduction>
+      <p>
+        A <term>vector space</term> over a field <m>\field</m> is a
+        set <m>V</m> that is closed under two operations:
+        <ul>
+          <li>
+            <p>
+              scalar multiplication <m>\field\times V\to V</m>, and
+            </p>
+          </li>
+          <li>
+            <p>
+              addition <m>V\times V \to V</m>.
+            </p>
+          </li>
+        </ul>
+      </p>
+
+      <p>
+        Here are some examples of vector spaces:
+        <ol>
+          <li>
+            <p>
+              <m>\real^n</m> is a vector space over <m>\real</m> (so
+              you're already an expert in vector spaces!)
+            </p>
+          </li>
+          <li>
+            <p>
+              <m>\field[x]</m>, the set of polynomials with
+              coefficients in <m>\field</m>, is a vector space over
+              <m>\field</m>.
+            </p>
+          </li>
+          <li>
+            <p>
+              <m>\field^{m,n}</m>, the set of <m>m\times n</m>
+              matrices whose entries are in <m>\field</m>, is a
+              vector space over <m>\field</m>.
+            </p>
+          </li>
+        </ol>
+      </p>
+    </introduction>
+
+    <task>
+      <introduction>
+        <p>
+          Determine whether the following sets are vector spaces and,
+          if so, identify the field <m>\field</m>.  Explain your
+          thinking.
+        </p>
+      </introduction>
+
+      <task workspace="1in">
+        <statement>
+          <p>
+            <m>\real_3[x]</m>, the set of polynomials with real
+            coefficients whose degree is less than or equal to 3.
+          </p>
+        </statement>
+        <solution component="01">
+          <p>
+          </p>
+        </solution>
+      </task>
+
+      <task workspace="1.2in">
+        <statement>
+          <p>
+            <m>\{p(x)\in\real_3[x] \mid p(0)=0\}</m>.
+          </p>
+        </statement>
+        <solution component="01">
+          <p>
+          </p>
+        </solution>
+      </task>
+
+      <task workspace="1.2in">
+        <statement>
+          <p>
+            <m>\{p(x)\in\real_3[x] \mid p(1)=3\}</m>.
+          </p>
+        </statement>
+        <solution component="01">
+          <p>
+          </p>
+        </solution>
+      </task>
+
+      <task workspace="1.2in">
+        <statement>
+          <p>
+            <m>\{p(x)\in\real_3[x] \mid p'(1)=0\}</m> where
+            <m>p'(x)</m> is the derivative of <m>p(x)</m>.
+          </p>
+        </statement>
+        <solution component="01">
+          <p>
+          </p>
+        </solution>
+      </task>
+
+      <task workspace="1.2in">
+        <statement>
+          <p>
+            <m>\{A\in\complex^{2,2} \mid \det(A)=0\}</m>.  That is,
+            the set of <m>2\times2</m> matrices with complex
+            coefficients having determinant 0.
+          </p>
+        </statement>
+        <solution component="01">
+          <p>
+          </p>
+        </solution>
+      </task>
+    </task>
+
+    <task workspace="1.5in">
+      <statement>
+        <p>
+          Create two more examples of sets, different than the ones
+          we've seen so far, where one set is a vector space over a
+          field and the other is not.
+        </p>
+      </statement>
+      <solution component="01">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <exercise>
+    <introduction>
+      <p>
+        There are additional conditions that must be satisfied for a
+        set with operations to be a vector space.  They are stated
+        here: <url href="https://gvsu.edu/s/2ZR">gvsu.edu/s/2ZR</url>.
+      </p>
+    </introduction>
+
+    <task workspace="1.25in">
+      <statement>
+        <p>
+          After reading those conditions, give two separate
+          explanations for why
+          <m>\real^+=\{x\in\real \mid x\geq 0\}</m> is not a vector
+          space.
+        </p>
+      </statement>
+      <solution component="01">
+        <p>
+        </p>
+      </solution>
+    </task>
+
+    <task>
+      <introduction>
+        <p>
+          Suppose we define <m>V</m> to be the set of <m>2\times2</m>
+          matrices with real entries, scalar multiplication in the
+          usual way, and <q>addition</q> to be <m>(A,B)\to AB</m>,
+          the ordinary matrix product of <m>A</m> and <m>B</m>.
+        </p>
+      </introduction>
+
+      <task workspace="0.5in">
+        <statement>
+          <p>
+            If <m>V</m> were a vector space, what would the
+            <q>additive identity</q> be?  Explain your response.
+          </p>
+        </statement>
+        <solution component="01">
+          <p>
+          </p>
+        </solution>
+      </task>
+
+      <task workspace="1in">
+        <statement>
+          <p>
+            Find as many explanations as you can for why <m>V</m> is
+            not a vector space.
+          </p>
+        </statement>
+        <solution component="01">
+          <p>
+          </p>
+        </solution>
+      </task>
+    </task>
+  </exercise>
+</worksheet>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<section xml:id="targets" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Learning targets</title>
+
+  <p>
+    <em>Note:</em> These learning targets are subject to change as we
+    progress through the semester.
+  </p>
+
+  <p>
+    <ol>
+      <li><p>I can identify a vector space and perform the algebraic
+      operations of scalar multiplication and vector addition in a
+      vector space.</p></li>
+
+      <li><p>I can reason about the concepts of span and linear
+      independence in a vector space and identify a basis of a vector
+      space.</p></li>
+
+      <li><p>I can identify a linear transformation between vector
+      spaces and describe important subspaces associated with a
+      linear transformation.</p></li>
+
+      <li><p>I can describe the matrix associated to a linear
+      transformation if given bases for the domain and
+      codomain.</p></li>
+
+      <li><p>I can describe important objects in an inner product
+      space, such as orthogonal and orthonormal bases.  I can
+      implement the Gram-Schmidt algorithm.</p></li>
+
+      <li><p>Given an operator on a finite dimensional vector space, I
+      can find the annihilating polynomial of a vector <m>v</m> and
+      reason using it.</p></li>
+
+      <li><p>I can use the minimal polynomial of a linear operator to
+      draw conclusions about the operator.</p></li>
+
+      <li><p>I can describe and reason with conditions that imply that
+      a linear operator can be represented by an upper triangular
+      matrix.</p></li>
+
+      <li><p>I can describe and reason with key properties of
+      nilpotent operators.</p></li>
+
+      <li><p>I can describe generalized eigenvectors and their role in
+      identifying canonical forms, e.g. Jordan canonical form, for the
+      matrix associated to a linear operator.</p></li>
+
+      <li><p>I can describe and implement the power method for finding
+      the eigenvalues of a linear operator.</p></li>
+
+      <li><p>I can describe and implement the QR method for finding
+      the eigenvalues of a linear operator.</p></li>
+
+      <li><p>I can describe and implement other iterative methods for
+      finding the eigenvalues of a linear operator.</p></li>
+    </ol>
+  </p>
+</section>
